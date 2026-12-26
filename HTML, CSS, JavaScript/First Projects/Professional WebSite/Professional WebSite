@@ -1,1 +1,122 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Professional WebSite (Growth App): página de aterrizaje (landing page) para una
+herramienta de gestión y crecimiento dirigida a startups y pequeños negocios.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Professional WebSite es el sitio de presentación de un producto de software
+ficticio llamado Growth App. Reúne las secciones típicas de una página
+comercial moderna: navegación, mensaje principal, video demostrativo,
+testimonios, planes de precios, preguntas frecuentes y pie de página con
+suscripción.
+ 
+Su finalidad es persuadir al visitante y guiarlo hacia una acción, como
+comenzar a usar el producto o agendar una demostración. Está desarrollado
+únicamente con HTML5 y CSS3, sin JavaScript. Todo el contenido está en español.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+La página presenta, de arriba abajo:
+ 
+- Barra de navegación: logotipo, enlaces Inicio, Nosotros y Blog, y el botón
+  "Iniciar sesión". En pantallas pequeñas el menú se oculta y aparece un botón
+  de hamburguesa, con un menú lateral preparado en el CSS.
+- Portada: mensaje principal "Una solución potente para hacer crecer tu
+  startup. ¡Rápido!", una breve explicación y los botones "Comenzar" y
+  "Agendar una demo".
+- Sección de video: título "Descubre cómo funciona y empieza en menos de 2
+  minutos", imagen de vista previa y botón de acción.
+- Testimonios: tres tarjetas con opiniones de clientes (Capodopera, Red Bolt y
+  Slide).
+- Precios: dos planes. Básico, gratuito y sin tarjeta de crédito, y Premium, por
+  $49 al mes, con las funciones que incluye cada uno y un botón por plan.
+- Preguntas frecuentes: seis preguntas organizadas en un acordeón, con las
+  pestañas Todas, Primeros pasos y Precios.
+- Pie de página: formulario de suscripción al boletín, enlaces agrupados en
+  Empresa, Recursos y Contacto, e iconos de redes sociales.
+ 
+Interacciones activas:
+- Los enlaces y botones cambian de color o transparencia al pasar el cursor,
+  con una transición de 0,5 segundos.
+ 
+Estados diseñados en el CSS, aún sin activar:
+- El menú móvil está preparado para deslizarse desde el borde derecho cuando
+  reciba la clase "active".
+- Cada respuesta de las preguntas frecuentes está preparada para mostrarse u
+  ocultarse mediante la clase "open".
+ 
+Como esta versión no incluye JavaScript, nada añade ni quita esas clases: el
+botón de hamburguesa aparece en pantallas pequeñas, pero el menú no se abre, y
+solo la primera respuesta de las preguntas frecuentes permanece visible.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Estructura completa de una landing page profesional, con llamadas a la acción
+  en cada sección clave.
+- Sistema de diseño reutilizable: clases para contenedores, tarjetas, botones,
+  tamaños de texto y colores de fondo.
+- Paleta sencilla definida con variables CSS (azul #4891ff, gris claro y negro).
+- Tipografía Poppins en cuatro pesos.
+- Alternancia de secciones claras y oscuras para marcar ritmo visual.
+- Cuadrículas con CSS Grid para testimonios, planes y pie de página.
+- Diseño adaptable con puntos de ruptura en 960, 670 y 500 px.
+- Imagen de portada distinta para escritorio y móvil.
+- Iconos con Font Awesome.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica con nav, section, footer, form y listas.
+- CSS3: variables, Flexbox, Grid, posicionamiento fijo, transiciones y media
+  queries.
+- Google Fonts: Poppins.
+- Font Awesome 6.4.2: iconos, cargado desde una red de distribución.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+Estructura de archivos esperada:
+ 
+    index.html         estructura y contenido
+    css/style.css      estilos y adaptación a pantallas
+    images/            logotipos, favicon, fondos de portada y vista previa
+ 
+a) El HTML organiza cada bloque en una sección con una clase propia (hero,
+   video, testimonials, pricing, faq, footer).
+b) Las clases utilitarias (.container, .container-sm, .card, .btn, .text-xl,
+   .bg-black, etc.) se combinan para evitar repetir estilos.
+c) Flexbox alinea la barra de navegación y las acciones. Grid distribuye las
+   tarjetas: tres columnas para testimonios, dos para precios y cuatro
+   para el pie de página.
+d) Con 670 px o menos, el menú principal se oculta, aparece el botón de
+   hamburguesa, las cuadrículas pasan a una columna, el texto se reduce y la
+   portada cambia de imagen y altura.
+e) El menú móvil está siempre en el documento, pero fuera de la pantalla
+   (right: -300px). La regla .mobile-menu.active lo desplaza a la vista, pero
+   la clase no se aplica en esta versión.
+f) Las respuestas del acordeón tienen display: none por defecto y display:
+   block cuando incluyen la clase "open"; solo la primera la trae escrita en el
+   HTML.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Presentar un producto digital de forma clara y atractiva y convertir visitantes
+en usuarios. Además, sirve como plantilla profesional para presentar un servicio
+de software, con una estructura que puede adaptarse a otros productos.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Maquetación de una página comercial completa con HTML semántico.
+- Diseño con Flexbox y CSS Grid.
+- Diseño adaptable (responsive) con media queries.
+- Variables CSS y clases utilitarias reutilizables.
+- Organización de los estilos por componentes y secciones.
+- Patrones de interfaz de aplicaciones SaaS: precios, testimonios, preguntas
+  frecuentes y boletín.
+- Estilos preparados para menús desplegables y acordeones basados en cambios de
+  clase.
+- Uso de fuentes e iconos externos.
+- Adaptación de contenido a otro idioma.
 
+
+URL del proyecto:
+https://professional-website-eugv.netlify.app
