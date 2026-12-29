@@ -1,1 +1,106 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Movie WebSite (Netflix EUGV): página de inicio de una plataforma de películas,
+con una película destacada y un carrusel de recomendaciones animado con CSS.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Movie WebSite es una interfaz web inspirada en el diseño de las plataformas de
+streaming. Combina un encabezado con navegación, una portada a pantalla ancha
+con la película destacada y una fila de pósteres que se desplaza sola de forma
+continua.
+ 
+Es un proyecto educativo de práctica de diseño y maquetación, sin relación con
+ninguna plataforma comercial. Está desarrollado únicamente con HTML5 y CSS3, sin
+JavaScript, frameworks ni servidor propio.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+La página muestra, de arriba abajo:
+ 
+- Encabezado: el logotipo en tipografía Bebas Neue y un menú con Inicio,
+  Programas, Películas, Más Recientes y Mi lista. Inicio aparece resaltado
+  como sección activa.
+- Película principal: imagen de fondo a pantalla ancha con el título
+  "Interestellar", su sinopsis y dos botones, "Reproducir" y "Más información",
+  con iconos.
+- Películas recomendadas: carrusel de siete pósteres que avanzan de forma
+  automática y en bucle continuo.
+ 
+Interacciones:
+- Los enlaces del menú y los botones cambian de aspecto al pasar el cursor.
+- El carrusel se detiene al pasar el cursor sobre él o al enfocar un póster con
+  el teclado, y se reanuda al retirarlo.
+- Cada póster se agranda al pasar el cursor.
+- Si el sistema del usuario pide reducir el movimiento, el carrusel deja de
+  animarse y puede desplazarse manualmente.
+ 
+Los enlaces y los botones están maquetados, pero todavía no abren contenido ni
+reproducen nada.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Carrusel infinito sin JavaScript: la lista se duplica y se anima con
+  @keyframes hasta la mitad de su ancho, de modo que el reinicio es invisible.
+- Copias del carrusel ocultas para los lectores de pantalla (aria-hidden) y
+  fuera del orden de tabulación.
+- Portada con degradado oscuro sobre la imagen para mantener legible el texto.
+- Paleta inspirada en el cine y el streaming: fondo #141414 y rojo #E50914.
+- Medidas relativas (em, vw, porcentajes) que escalan el diseño con la pantalla.
+- Diseño adaptable para tabletas y celulares.
+- Atención a la accesibilidad: foco, movimiento reducido y textos alternativos.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica con header, nav, main y section.
+- CSS3: variables, Flexbox, animaciones con @keyframes, transiciones,
+  pseudoclases (:hover y :focus-within) y media queries.
+- Google Fonts: Bebas Neue y Open Sans.
+- Font Awesome 6.5.2: iconos de reproducir e información.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+Estructura de archivos esperada:
+ 
+    index.html       estructura y contenido
+    css/style.css    estilos, animación y adaptación a pantallas
+    img/             pósteres (1.png a 7.png) e imagen de fondo (backdrop.jpg)
+ 
+a) El encabezado usa Flexbox con justify-content: space-between para colocar el
+   logotipo y el menú en los extremos.
+b) La portada es un contenedor de altura mínima con el degradado y la imagen
+   como fondo (cover y centrado). Con display: flex y align-items: end, el
+   contenido se coloca en la parte inferior.
+c) El tamaño de la portada se define en em. Al cambiar el font-size en
+   pantallas pequeñas, títulos, botones y espacios se ajustan juntos.
+d) El carrusel es una fila de ancho máximo (width: max-content) dentro de un
+   contenedor con overflow: hidden. Contiene los siete pósteres y una copia de
+   los mismos siete.
+e) La animación "desplazar" mueve la fila de 0 a -50 % cada 30 segundos, en
+   bucle lineal. Al terminar la mitad, el primer póster de la copia ocupa el
+   lugar del original y el ciclo continúa sin saltos.
+f) :hover y :focus-within en .carousel aplican animation-play-state: paused.
+g) Con 800 px o menos, el encabezado pasa a una columna, los logotipos
+   disminuyen, la sinopsis ocupa todo el ancho y los pósteres crecen de 18vw a
+   30vw.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Practicar el diseño de una interfaz de entretenimiento atractiva y adaptable,
+y demostrar que efectos habituales, como un carrusel continuo, pueden
+resolverse con CSS puro y de forma accesible.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Maquetación de una página completa con HTML semántico.
+- Diseño con Flexbox y posicionamiento de contenido sobre imágenes de fondo.
+- Animaciones CSS: @keyframes, duración, repetición y pausa.
+- Técnica de carrusel infinito mediante duplicación de elementos.
+- Transiciones y efectos de interacción con :hover y :focus-within.
+- Diseño adaptable con unidades relativas y media queries.
+- Variables CSS y organización del código por secciones.
+- Accesibilidad: aria-hidden, tabindex, prefers-reduced-motion.
+- Uso de fuentes e iconos externos.
 
+URL del proyecto:
+https://movie-website-eugv.netlify.app
