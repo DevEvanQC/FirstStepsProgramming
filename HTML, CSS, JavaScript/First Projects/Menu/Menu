@@ -1,1 +1,77 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Menu de navegación (Menu EUGV): barra de navegación superior responsiva con
+logotipo y enlaces, construida con HTML y CSS.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Menu de navegación es un componente de interfaz que reproduce la barra superior
+de un sitio web: la marca (logotipo y nombre "E. U. G. V") a la izquierda y un
+menú con tres enlaces a la derecha, sobre un fondo oscuro.
+ 
+Es un proyecto de práctica centrado en un único elemento, el encabezado de
+navegación, que puede reutilizarse como base de un sitio mayor. Está
+desarrollado solo con HTML5 y CSS3, sin JavaScript.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+- Muestra una barra con el logotipo, el nombre "E. U. G. V" y los enlaces
+  Inicio, Codigos y Contacto.
+- Cambia a rojo el color de un enlace al pasar el cursor o al enfocarlo con el
+  teclado.
+- Gira ligeramente y agranda el logotipo al pasar el cursor sobre la marca.
+- Apila la marca y el menú, centrados, en pantallas de 480 px o menos.
+ 
+Los enlaces están maquetados, pero todavía apuntan a "#" y no llevan a otras
+páginas.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Diseño sencillo y limpio, con alto contraste (texto blanco sobre #16171b).
+- Efectos de interacción hechos solo con CSS.
+- Atención al teclado mediante :focus-visible.
+- Distribución adaptable con Flexbox, sin valores fijos de ancho.
+- Estructura semántica con header, nav, ul y li.
+- Imagen del logotipo ajustada sin deformarse (object-fit: contain).
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica de la barra y del menú.
+- CSS3: Flexbox, transiciones, transformaciones, pseudoclases y media queries.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+El proyecto consta de dos archivos: index.html (estructura) y styles.css
+(apariencia).
+ 
+a) El elemento header.barra contiene la marca (un enlace con imagen y texto) y
+   la navegación.
+b) La barra usa display: flex con justify-content: space-between, lo que separa
+   la marca y el menú en los extremos. flex-wrap permite que bajen a otra línea
+   si no caben.
+c) La marca también es un contenedor flex, que alinea el logotipo y el texto con
+   un espacio de 10 px.
+d) El menú es una lista (ul.menu) convertida en fila con Flexbox y sin viñetas.
+e) El selector .marca:hover .logo aplica rotate(-8deg) scale(1.1), y la regla
+   transition: transform 0.3s suaviza el movimiento.
+f) Con 480 px o menos, la media query cambia la barra a flex-direction: column y
+   centra su contenido.
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Practicar la construcción de un encabezado de navegación, el componente más
+común de cualquier sitio web, con una estructura limpia y adaptable. Sirve como
+base para proyectos más grandes.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- HTML semántico para navegación.
+- Maquetación con Flexbox: alineación, espaciado y envoltura.
+- Estilos de listas y enlaces.
+- Pseudoclases :hover y :focus-visible.
+- Transiciones y transformaciones CSS.
+- Diseño adaptable con media queries.
+- Reinicio de márgenes y box-sizing global.
 
+URL del proyecto: 
+https://menu-eugv.netlify.app
