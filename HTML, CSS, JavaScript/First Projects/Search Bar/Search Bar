@@ -1,1 +1,92 @@
+1. NOMBRE DEL PROYECTO
+--------------------------------------------------------------------------------
+Search bar (Buscador E.U.G.V): página de búsqueda con las siglas E.U.G.V en
+colores y una barra de búsqueda animada, construida con HTML y CSS.
+ 
+2. DESCRIPCIÓN GENERAL
+--------------------------------------------------------------------------------
+Search bar es una página de inicio minimalista, con un diseño inspirado en la
+interfaz de los buscadores web: las siglas "E.U.G.V" en grande sobre fondo
+blanco y, debajo, una barra de búsqueda en forma de píldora con un botón de
+micrófono y otro de lupa.
+ 
+El formulario envía la consulta al motor de búsqueda de Google, de modo que la
+página funciona como un acceso directo personalizado. Es un proyecto educativo
+de práctica de diseño, sin relación con Google. Está desarrollado únicamente
+con HTML5 y CSS3, sin JavaScript.
+ 
+3. ¿QUÉ HACE EL PROYECTO?
+--------------------------------------------------------------------------------
+- Muestra las siglas E.U.G.V, cada letra con un color distinto: azul, rojo,
+  amarillo y verde.
+- Coloca el cursor en el campo de texto al abrir la página (autofocus).
+- Permite escribir una consulta y enviarla con la tecla Enter o con el botón de
+  lupa. El navegador abre los resultados de búsqueda de Google para ese texto.
+- Realza la barra con una sombra más intensa al pasar el cursor o al escribir.
+- Emite ondas rojas desde el botón del micrófono al pasar el cursor o al
+  enfocarlo.
+- Inclina y agranda el botón de lupa al pasar el cursor, con una sombra azul.
+ 
+El botón del micrófono es solo visual: todavía no realiza ninguna acción.
+ 
+4. CARACTERÍSTICAS PRINCIPALES
+--------------------------------------------------------------------------------
+- Búsqueda real sin JavaScript: el formulario usa el método GET hacia la
+  dirección de búsqueda de Google, con el campo "q".
+- Iconos creados como imágenes SVG incrustadas en el CSS, sin archivos de
+  imagen externos.
+- Fondo del botón de lupa con dos capas: icono y degradado azul violeta.
+- Animación de pulso en el micrófono, hecha con @keyframes.
+- Tipografía Poppins para las siglas.
+- Tamaño de las siglas adaptable con clamp().
+- Atención a la accesibilidad: etiquetas aria-label en el campo y los botones,
+  y estilos de foco para el teclado.
+ 
+5. TECNOLOGÍAS UTILIZADAS
+--------------------------------------------------------------------------------
+- HTML5: estructura semántica con main, h1 y form.
+- CSS3: Flexbox, clamp(), sombras, bordes redondeados, transiciones,
+  animaciones con @keyframes, pseudoclases (:hover, :focus-within y
+  :focus-visible) e imágenes SVG en formato data URI.
+- Google Fonts: Poppins.
+ 
+6. FUNCIONAMIENTO
+--------------------------------------------------------------------------------
+El proyecto consta de dos archivos: index.html (estructura) y styles.css
+(apariencia).
+ 
+a) El título h1 contiene cuatro elementos span, uno por letra, con una clase de
+   color (.azul, .rojo, .amarillo y .verde). Los puntos conservan el gris del
+   encabezado.
+b) El formulario (form.barra) tiene como action la dirección de búsqueda de
+   Google. Al enviarlo, el navegador agrega "?q=" más el texto escrito, y el
+   usuario llega a los resultados.
+c) La barra usa Flexbox para alinear el campo y los dos botones. El campo
+   ocupa el espacio restante (flex: 1) y no tiene borde propio, de modo que el
+   contenedor funciona como el campo visible.
+d) La regla .barra:focus-within cambia la sombra de toda la barra cuando el
+   campo recibe el foco.
+e) Los botones redondos (.icono) usan una imagen SVG como fondo, centrada y de
+   24 px. El micrófono pulsa con una animación infinita y la lupa gira con una
+   transformación.
+f) El botón de micrófono es type="button" y no envía el formulario. El botón de
+   lupa es type="submit".
+ 
+7. OBJETIVO DEL PROYECTO
+--------------------------------------------------------------------------------
+Practicar la construcción de un componente de interfaz muy común, una barra de
+búsqueda, cuidando la apariencia, la interacción y la accesibilidad, y
+mostrando que un formulario HTML ya permite buscar sin necesidad de programar
+en JavaScript.
+ 
+8. CONOCIMIENTOS APLICADOS
+--------------------------------------------------------------------------------
+- Formularios HTML: método, acción y campos con nombre.
+- Maquetación con Flexbox y diseño adaptable con unidades relativas.
+- Imágenes SVG integradas en CSS (data URI) y fondos en varias capas.
+- Animaciones y transiciones CSS.
+- Pseudoclases de interacción: :hover, :focus-within y :focus-visible.
+- Accesibilidad básica con aria-label.
+- Uso de fuentes externas y paletas de color.
 
+URL del proyecto: https://search-bar-eugv.netlify.app
